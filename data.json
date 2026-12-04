@@ -8,7 +8,7 @@
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
-  "content": "<img class=\"max-w-full h-auto rounded\" src=\"/uploads/01_bonanza_billion.webp\" alt=\"Bonanza Billion\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/02_9_coins.webp\" alt=\"9 Coins\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/03_coin_strike.webp\" alt=\"Coin Strike\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/04_gemhalla.webp\" alt=\"Gemhalla\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/05_striking_diamond_xxl.webp\" alt=\"Striking Diamond XXL\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/06_9_coins_2.webp\" alt=\"9 Coins Hold the Jackpot\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/07_cygnus_4.webp\" alt=\"Cygnus 4\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/08_hell_hot_1000.webp\" alt=\"Hell Hot 1000\" style=\"width: 100%;\">",
+  "content": "<table style=\"width: 100%; table-layout: fixed; border: none; border-collapse: separate; border-spacing: 8px;\">\n  <colgroup>\n    <col style=\"width: 25%;\">\n    <col style=\"width: 25%;\">\n    <col style=\"width: 25%;\">\n    <col style=\"width: 25%;\">\n  </colgroup>\n  <tbody>\n    <tr>\n      <td style=\"border: none; padding: 0;\">\n        <img class=\"max-w-full h-auto rounded\" src=\"/uploads/01_bonanza_billion.webp\" alt=\"Bonanza Billion\" style=\"width: 100%; height: auto; display: block; border-radius: 8px;\">\n      </td>\n      <td style=\"border: none; padding: 0;\">\n        <img class=\"max-w-full h-auto rounded\" src=\"/uploads/02_9_coins.webp\" alt=\"9 Coins\" style=\"width: 100%; height: auto; display: block; border-radius: 8px;\">\n      </td>\n      <td style=\"border: none; padding: 0;\">\n        <img class=\"max-w-full h-auto rounded\" src=\"/uploads/03_coin_strike.webp\" alt=\"Coin Strike\" style=\"width: 100%; height: auto; display: block; border-radius: 8px;\">\n      </td>\n      <td style=\"border: none; padding: 0;\">\n        <img class=\"max-w-full h-auto rounded\" src=\"/uploads/04_gemhalla.webp\" alt=\"Gemhalla\" style=\"width: 100%; height: auto; display: block; border-radius: 8px;\">\n      </td>\n    </tr>\n    <tr>\n      <td style=\"border: none; padding: 0;\">\n        <img class=\"max-w-full h-auto rounded\" src=\"/uploads/05_striking_diamond_xxl.webp\" alt=\"Striking Diamond XXL\" style=\"width: 100%; height: auto; display: block; border-radius: 8px;\">\n      </td>\n      <td style=\"border: none; padding: 0;\">\n        <img class=\"max-w-full h-auto rounded\" src=\"/uploads/06_9_coins_2.webp\" alt=\"9 Coins Hold the Jackpot\" style=\"width: 100%; height: auto; display: block; border-radius: 8px;\">\n      </td>\n      <td style=\"border: none; padding: 0;\">\n        <img class=\"max-w-full h-auto rounded\" src=\"/uploads/07_cygnus_4.webp\" alt=\"Cygnus 4\" style=\"width: 100%; height: auto; display: block; border-radius: 8px;\">\n      </td>\n      <td style=\"border: none; padding: 0;\">\n        <img class=\"max-w-full h-auto rounded\" src=\"/uploads/08_hell_hot_1000.webp\" alt=\"Hell Hot 1000\" style=\"width: 100%; height: auto; display: block; border-radius: 8px;\">\n      </td>\n    </tr>\n  </tbody>\n</table>",
   "pages": [
     {
       "id": 242,
@@ -487,8 +487,8 @@
     }
   ],
   "url": "orovon.co.nl",
-  "_generated_at": "2026-12-04T12:14:55.884Z",
+  "_generated_at": "2026-12-04T12:19:01.771Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-04T12:14:56.548Z",
-  "_deploy_trigger": "nyufg"
+  "_last_deploy": "2026-12-04T12:19:02.481Z",
+  "_deploy_trigger": "54d647"
 }
