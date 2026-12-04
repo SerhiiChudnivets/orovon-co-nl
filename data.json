@@ -381,8 +381,18 @@
     },
     {
       "link": "/play/",
-      "image": "/uploads/2767b5abec611eeaecc8af4ad65c2a43.svg",
-      "image_alt": "btc"
+      "image": "/uploads/292521eb44c05ec0fdfefa6dbaa3dd0c.svg",
+      "image_alt": "apple pay"
+    },
+    {
+      "link": "/play/",
+      "image": "/uploads/acd94c7d64c4572fa58fc8f828f74bd8.svg",
+      "image_alt": "googlepay"
+    },
+    {
+      "link": "/play/",
+      "image": "/uploads/726d0d161f25ded497bd904b95c8dafc.svg",
+      "image_alt": "bank transfer"
     }
   ],
   "Slots": [
@@ -459,8 +469,8 @@
     }
   ],
   "url": "orovon.co.nl",
-  "_generated_at": "2026-12-04T13:59:54.643Z",
+  "_generated_at": "2026-12-04T15:35:23.719Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-04T13:59:55.392Z",
-  "_deploy_trigger": "m5dtgj"
+  "_last_deploy": "2026-12-04T15:35:24.442Z",
+  "_deploy_trigger": "qrtr29"
 }
