@@ -1,6 +1,6 @@
 {
   "name": "orovon.co.nl",
-  "site_name": "orovon.co.nl",
+  "site_name": "Orovon Casino | Welkomstbonus 150% tot €1.500 + 100 FS",
   "html_head": "<meta name=\"google-site-verification\" content=\"yQ5wp4uNyZG2gWO79oXOksYGWtOGzP00lCvlMm0fNqI\" />\n<link rel=\"canonical\" href=\"https://infernos.co.nl/\">\n\n",
   "template": "tupchiy",
   "language_code": "nl-NL",
@@ -8,7 +8,7 @@
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
-  "content": "<div style=\"display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,max(260px,calc((100% - 60px)/4))),1fr)); gap: 20px; width: 100%; max-width: 100%; margin: 20px 0; box-sizing: border-box;\">\n\n<a style=\"display: block; width: 100%; aspect-ratio: 493/307; overflow: hidden; border-radius: 12px; line-height: 0;\" href=\"/play/\">\n<img style=\"display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 12px;\" src=\"https://riviera-spin.co.uk/wp-content/uploads/2026/12/3-fortune-pots-hold-and-win.webp\" alt=\"3 Fortune Pots Hold &amp; Win\" />\n</a>\n\n<a style=\"display: block; width: 100%; aspect-ratio: 493/307; overflow: hidden; border-radius: 12px; line-height: 0;\" href=\"/play/\">\n<img style=\"display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 12px;\" src=\"https://riviera-spin.co.uk/wp-content/uploads/2026/12/aim-and-win.webp\" alt=\"Aim &amp; Win\" />\n</a>\n\n<a style=\"display: block; width: 100%; aspect-ratio: 493/307; overflow: hidden; border-radius: 12px; line-height: 0;\" href=\"/play/\">\n<img style=\"display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 12px;\" src=\"https://riviera-spin.co.uk/wp-content/uploads/2026/12/manhattan-goes-wild.webp\" alt=\"Manhattan Goes Wild\" />\n</a>\n\n<a style=\"display: block; width: 100%; aspect-ratio: 493/307; overflow: hidden; border-radius: 12px; line-height: 0;\" href=\"/play/\">\n<img style=\"display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 12px;\" src=\"https://riviera-spin.co.uk/wp-content/uploads/2026/12/pantera-rica.webp\" alt=\"Pantera Rica\" />\n</a>\n\n<a style=\"display: block; width: 100%; aspect-ratio: 493/307; overflow: hidden; border-radius: 12px; line-height: 0;\" href=\"/play/\">\n<img style=\"display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 12px;\" src=\"https://riviera-spin.co.uk/wp-content/uploads/2026/12/red-dog.webp\" alt=\"Red Dog\" />\n</a>\n\n<a style=\"display: block; width: 100%; aspect-ratio: 493/307; overflow: hidden; border-radius: 12px; line-height: 0;\" href=\"/play/\">\n<img style=\"display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 12px;\" src=\"https://riviera-spin.co.uk/wp-content/uploads/2026/12/serial.webp\" alt=\"Serial\" />\n</a>\n\n<a style=\"display: block; width: 100%; aspect-ratio: 493/307; overflow: hidden; border-radius: 12px; line-height: 0;\" href=\"/play/\">\n<img style=\"display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 12px;\" src=\"https://riviera-spin.co.uk/wp-content/uploads/2026/12/volcano-coins.webp\" alt=\"Volcano Coins\" />\n</a>\n\n<a style=\"display: block; width: 100%; aspect-ratio: 493/307; overflow: hidden; border-radius: 12px; line-height: 0;\" href=\"/play/\">\n<img style=\"display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 12px;\" src=\"https://riviera-spin.co.uk/wp-content/uploads/2026/12/wild-skyfire.webp\" alt=\"Wild Skyfire\" />\n</a>\n\n</div>",
+  "content": "<img class=\"max-w-full h-auto rounded\" src=\"/uploads/01_bonanza_billion.webp\" alt=\"Bonanza Billion\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/02_9_coins.webp\" alt=\"9 Coins\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/03_coin_strike.webp\" alt=\"Coin Strike\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/04_gemhalla.webp\" alt=\"Gemhalla\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/05_striking_diamond_xxl.webp\" alt=\"Striking Diamond XXL\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/06_9_coins_2.webp\" alt=\"9 Coins 2\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/07_cygnus_4.webp\" alt=\"Cygnus 4\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/08_hell_hot_1000.webp\" alt=\"Hell Hot 1000\">",
   "pages": [
     {
       "id": 242,
@@ -279,7 +279,7 @@
       }
     ]
   },
-  "seo_description": null,
+  "seo_description": "Ontdek Orovon Casino online met meer dan 9.500 spellen, live casino, crash games en AURA-missies. Bekijk onze bonussen, betaalmethoden en spelvoorwaarden. 18+.",
   "redirect_site": null,
   "hero_title": "Infernos Casino",
   "hero_subtitle": "375% tot €2.000 + 300 FS",
@@ -296,7 +296,7 @@
   "bonus_title": "Bonussen en acties ",
   "get_bonus_btn_text": "Ontdek meer",
   "redirect_link": "/play/",
-  "home_name": "Infernos Casino",
+  "home_name": "Orovon Casino",
   "subdomains": null,
   "accent_color": "#334155",
   "main_background": "#060100",
@@ -307,9 +307,15 @@
   "color_highlight_text": "#b00f17",
   "color_main_btn_text": "#ffffff",
   "cta_background": "#b00f17",
-  "logo": null,
-  "popup_logo": null,
-  "main_background_img": null,
+  "logo": {
+    "url": "/uploads/orovon-casino-logo.webp"
+  },
+  "popup_logo": {
+    "url": "/uploads/orovon-casino-logo.webp"
+  },
+  "main_background_img": {
+    "url": "/uploads/orovon-casino-banner.webp"
+  },
   "header_menu": [
     {
       "link": "/login/",
@@ -481,8 +487,8 @@
     }
   ],
   "url": "orovon.co.nl",
-  "_generated_at": "2026-12-04T09:33:25.413Z",
+  "_generated_at": "2026-12-04T12:10:45.290Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-04T09:33:26.115Z",
-  "_deploy_trigger": "0euwli"
+  "_last_deploy": "2026-12-04T12:10:45.989Z",
+  "_deploy_trigger": "s2hrpn"
 }
