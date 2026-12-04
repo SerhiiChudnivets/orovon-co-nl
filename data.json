@@ -1,6 +1,6 @@
 {
-  "name": "Copy of infernos.co.nl",
-  "site_name": "Infernos Casino – 375% tot €2.000 + 300 Free Spins",
+  "name": "orovon.co.nl",
+  "site_name": "orovon.co.nl",
   "html_head": "<meta name=\"google-site-verification\" content=\"yQ5wp4uNyZG2gWO79oXOksYGWtOGzP00lCvlMm0fNqI\" />\n<link rel=\"canonical\" href=\"https://infernos.co.nl/\">\n\n",
   "template": "tupchiy",
   "language_code": "nl-NL",
@@ -279,7 +279,7 @@
       }
     ]
   },
-  "seo_description": "Ontdek Infernos Casino met 13.000+ spellen, Live Casino, sportweddenschappen en VIP-beloningen. Welkomstpakket van 375% tot €2.000 + 300 Free Spins. 18+",
+  "seo_description": null,
   "redirect_site": null,
   "hero_title": "Infernos Casino",
   "hero_subtitle": "375% tot €2.000 + 300 FS",
@@ -307,15 +307,9 @@
   "color_highlight_text": "#b00f17",
   "color_main_btn_text": "#ffffff",
   "cta_background": "#b00f17",
-  "logo": {
-    "url": "/uploads/infernos-casino-logo.webp"
-  },
-  "popup_logo": {
-    "url": "/uploads/infernos-casino-logo.webp"
-  },
-  "main_background_img": {
-    "url": "/uploads/infernos-casino-banner.webp"
-  },
+  "logo": null,
+  "popup_logo": null,
+  "main_background_img": null,
   "header_menu": [
     {
       "link": "/login/",
@@ -487,8 +481,8 @@
     }
   ],
   "url": "orovon.co.nl",
-  "_generated_at": "2026-12-04T09:21:45.878Z",
+  "_generated_at": "2026-12-04T09:22:56.700Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-04T09:21:53.535Z",
-  "_deploy_trigger": "oy43mo"
+  "_last_deploy": "2026-12-04T09:22:57.539Z",
+  "_deploy_trigger": "knr7gx"
 }
