@@ -1,14 +1,14 @@
 {
   "name": "orovon.co.nl",
   "site_name": "Orovon Casino | Welkomstbonus 150% tot €1.500 + 100 FS",
-  "html_head": "<meta name=\"google-site-verification\" content=\"yQ5wp4uNyZG2gWO79oXOksYGWtOGzP00lCvlMm0fNqI\" />\n<link rel=\"canonical\" href=\"https://infernos.co.nl/\">\n\n",
+  "html_head": "<meta name=\"google-site-verification\" content=\"EiwSF1UHqJKG1Yvqm8in3zGqjTmO6ovUnPkFdgZM6RY\" />\n<link rel=\"canonical\" href=\"https://infernos.co.nl/\">\n\n",
   "template": "tupchiy",
   "language_code": "nl-NL",
   "allow_indexing": false,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
-  "content": "<img class=\"max-w-full h-auto rounded\" src=\"/uploads/01_bonanza_billion.webp\" alt=\"Bonanza Billion\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/02_9_coins.webp\" alt=\"9 Coins\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/03_coin_strike.webp\" alt=\"Coin Strike\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/04_gemhalla.webp\" alt=\"Gemhalla\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/05_striking_diamond_xxl.webp\" alt=\"Striking Diamond XXL\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/06_9_coins_2.webp\" alt=\"9 Coins 2\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/07_cygnus_4.webp\" alt=\"Cygnus 4\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/08_hell_hot_1000.webp\" alt=\"Hell Hot 1000\">",
+  "content": "<img class=\"max-w-full h-auto rounded\" src=\"/uploads/01_bonanza_billion.webp\" alt=\"Bonanza Billion\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/02_9_coins.webp\" alt=\"9 Coins\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/03_coin_strike.webp\" alt=\"Coin Strike\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/04_gemhalla.webp\" alt=\"Gemhalla\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/05_striking_diamond_xxl.webp\" alt=\"Striking Diamond XXL\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/06_9_coins_2.webp\" alt=\"9 Coins Hold the Jackpot\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/07_cygnus_4.webp\" alt=\"Cygnus 4\" style=\"width: 100%;\">\n<img class=\"max-w-full h-auto rounded\" src=\"/uploads/08_hell_hot_1000.webp\" alt=\"Hell Hot 1000\" style=\"width: 100%;\">",
   "pages": [
     {
       "id": 242,
@@ -487,8 +487,8 @@
     }
   ],
   "url": "orovon.co.nl",
-  "_generated_at": "2026-12-04T12:10:45.290Z",
+  "_generated_at": "2026-12-04T12:14:55.884Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-04T12:10:45.989Z",
-  "_deploy_trigger": "s2hrpn"
+  "_last_deploy": "2026-12-04T12:14:56.548Z",
+  "_deploy_trigger": "nyufg"
 }
