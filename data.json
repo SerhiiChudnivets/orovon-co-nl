@@ -294,9 +294,9 @@
   "main_background": "#0a151c",
   "secondary_background": "#1b222b",
   "button_background": "#ffa404",
-  "button_text_color": "#ffffff",
+  "button_text_color": "#000000",
   "text_color": "#ffffff",
-  "color_highlight_text": "#000000",
+  "color_highlight_text": "#ffffff",
   "color_main_btn_text": "#ffffff",
   "cta_background": "#ffa404",
   "logo": {
@@ -475,8 +475,8 @@
     }
   ],
   "url": "orovon.co.nl",
-  "_generated_at": "2026-12-04T13:32:17.502Z",
+  "_generated_at": "2026-12-04T13:34:12.588Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-04T13:32:18.131Z",
-  "_deploy_trigger": "azirvki"
+  "_last_deploy": "2026-12-04T13:34:13.240Z",
+  "_deploy_trigger": "8ictcg"
 }
