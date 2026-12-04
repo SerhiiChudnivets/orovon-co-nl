@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"EiwSF1UHqJKG1Yvqm8in3zGqjTmO6ovUnPkFdgZM6RY\" />\n<link rel=\"canonical\" href=\"https://orovon.co.nl/\">\n\n",
   "template": "tupchiy",
   "language_code": "nl-NL",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -459,8 +459,8 @@
     }
   ],
   "url": "orovon.co.nl",
-  "_generated_at": "2026-12-04T13:54:47.225Z",
+  "_generated_at": "2026-12-04T13:59:54.643Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-04T13:54:47.974Z",
-  "_deploy_trigger": "pxejz"
+  "_last_deploy": "2026-12-04T13:59:55.392Z",
+  "_deploy_trigger": "m5dtgj"
 }
